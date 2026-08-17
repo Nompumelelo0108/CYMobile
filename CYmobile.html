@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internet Packages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #FFD700;
+      color: #000;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background-color: #111;
+      border: 2px solid #FFD700;
+      border-radius: 10px;
+      width: 300px;
+      margin: 15px;
+      padding: 20px;
+      box-shadow: 0 0 10px #FFD700;
+    }
+    .card h2 {
+      color: #FFD700;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      color: #FFD700;
+      margin: 10px 0;
+    }
+    .details {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .form-section {
+      background-color: #111;
+      border: 2px solid #FFD700;
+      border-radius: 10px;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 600px;
+    }
+    .form-section h2 {
+      color: #FFD700;
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      color: #FFD700;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #FFD700;
+      border-radius: 5px;
+      background-color: #000;
+      color: #fff;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      width: 100%;
+      background-color: #FFD700;
+      color: #000;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #FFD700;
+      color: #000;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Internet Packages</h1>
+    <p>Choose the best plan for you</p>
+  </header>
+
+  <div class="container">
+    <!-- Mobile Internet Packages -->
+    <div class="card">
+      <h2>Silver 21GB</h2>
+      <p class="details">6GB Anytime + 15GB Streaming</p>
+      <p class="price">From R129 PM ×24</p>
+    </div>
+
+    <div class="card">
+      <h2>Gold 50GB</h2>
+      <p class="details">15GB Anytime + 25GB Streaming</p>
+      <p class="price">From R179 PM ×24</p>
+    </div>
+
+    <div class="card">
+      <h2>Platinum 100GB</h2>
+      <p class="details">30GB Anytime + 50GB Streaming</p>
+      <p class="price">From R259 PM ×24</p>
+    </div>
+
+    <div class="card">
+      <h2>Ruby 200GB</h2>
+      <p class="details">70GB Anytime + 100GB Streaming</p>
+      <p class="price">From R389 PM ×24</p>
+    </div>
+
+    <!-- Home Internet Packages -->
+    <div class="card">
+      <h2>Shesh@ 200GB</h2>
+      <p class="details">100GB at best 5G speed + 100GB up to 15 Mbps<br>Free 5G router.</p>
+      <p class="price">Only R369 PM</p>
+    </div>
+
+    <div class="card">
+      <h2>Shesh@ 600GB</h2>
+      <p class="details">300GB at best 5G speed + 300GB up to 30 Mbps<br>Free 5G router.</p>
+      <p class="price">Only R459 PM</p>
+    </div>
+
+    <div class="card">
+      <h2>Starter 15Mbps</h2>
+      <p class="details">Free 5G router<br>100GB fair usage policy<br>Speeds up to 15 Mbps.</p>
+      <p class="price">Only R339 PM</p>
+    </div>
+
+    <div class="card">
+      <h2>Pro 30Mbps</h2>
+      <p class="details">Free 5G router<br>300GB fair usage policy<br>Speeds up to 30 Mbps.</p>
+      <p class="price">Was R529 Now R429 PM ×36</p>
+    </div>
+
+    <div class="card">
+      <h2>Premium 50Mbps</h2>
+      <p class="details">Free 5G router<br>500GB fair usage policy<br>Speeds up to 50 Mbps.</p>
+      <p class="price">Only R619 PM</p>
+    </div>
+
+    <div class="card">
+      <h2>Infinite Unlimited</h2>
+      <p class="details">Free 5G router<br>1.5TB fair usage policy<br>Speeds up to Max.</p>
+      <p class="price">Only R1 199 PM</p>
+    </div>
+  </div>
+
+  <!-- Customer Requirements Form -->
+  <div class="form-section">
+    <h2>Customer Requirements</h2>
+    <form id="customerForm">
+      <label>ID Number:</label>
+      <input type="text" id="idNumber" required>
+
+      <label>Names and Surname:</label>
+      <input type="text" id="names" required>
+
+      <label>Single or Married:</label>
+      <select id="status">
+        <option value="Single">Single</option>
+        <option value="Married">Married</option>
+      </select>
+
+      <label>Full Home Address:</label>
+      <input type="text" id="homeAddress" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <label>Delivery Address:</label>
+      <input type="text" id="deliveryAddress" required>
+
+      <label>Nearest Landmark for Delivery:</label>
+      <input type="text" id="landmark">
+
+      <label>Employed or Self Employed:</label>
+      <select id="employment">
+        <option value="Employed">Employed</option>
+        <option value="Self Employed">Self Employed</option>
+      </select>
+
+      <label>How long have you been employed:</label>
+      <input type="text" id="employmentDuration">
+
+      <label>Monthly Income:</label>
+      <input type="text" id="income">
+
+      <label>Bank Name:</label>
+      <input type="text" id="bank">
+
+      <label>Account Number:</label>
+      <input type="text" id="account">
+
+      <label>Debit Date:</label>
+      <input type="text" id="debitDate">
+
+      <button type="button" onclick="sendToWhatsApp()">Send to WhatsApp</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Your Company Name - All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function sendToWhatsApp() {
+      let message = 
+        "Customer Requirements:\n" +
+        "ID Number: " + document.getElementById("idNumber").value + "\n" +
+        "Names: " + document.getElementById("names").value + "\n" +
+        "Status: " + document.getElementById("status").value + "\n" +
+        "Home Address: " + document.getElementById("homeAddress").value + "\n" +
+        "Email: " + document.getElementById("email").value + "\n" +
+        "Delivery Address: " + document.getElementById("deliveryAddress").value + "\n" +
+        "Landmark: " + document.getElementById("landmark").value + "\n" +
+        "Employment: " + document.getElementById("employment").value + "\n" +
+        "Employment Duration: " + document.getElementById("employmentDuration").value + "\n" +
+        "Monthly Income: " + document.getElementById("income").value + "\n" +
+        "Bank: " + document.getElementById("bank").value + "\n" +
+	"Account Number: " + document.getElementById("account").value + "\n" +
+        "Debit Date: " + document.getElementById("debitDate").value;
+
+      let url = "https://wa.me/27688659885?text=" + encodeURIComponent(message);
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
